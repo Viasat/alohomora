@@ -77,6 +77,6 @@ def save(token, profile):
 
     # Give the user some basic info as to what has just happened
     print("""\n\n----------------------------------------------------------------
-Your new access key pair has been stored in the AWS configuration file {0} under the {1} profile.'
-To use this credential, call the AWS CLI with the --profile option (e.g. aws --profile {1} ec2 describe-instances).'
+Your new access key pair has been stored in the AWS configuration file {0} under the {1} profile.
+To use this credential, call the AWS CLI with the --profile option (e.g. aws --profile {1} ec2 describe-instances).
 ----------------------------------------------------------------\n\n""".format(filename, profile))
